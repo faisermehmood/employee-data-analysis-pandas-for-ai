@@ -1,0 +1,21 @@
+EmployeeID,Name,Age,Gender,City,Department,Salary,Purchased
+1,Ali,25,Male,Dubai,IT,5000,Yes
+2,Sara,32,Female,Sharjah,HR,6500,No
+3,John,28,Male,Dubai,IT,5500,Yes
+4,Ayesha,35,Female,Abu Dhabi,Sales,7000,Yes
+5,Ahmed,22,Male,Sharjah,Support,4000,
+6,Fatima,29,Female,Dubai,HR,6000,No
+7,Omar,41,Male,Ajman,IT,9000,Yes
+8,Zainab,27,Female,Dubai,Sales,5800,
+9,Hassan,38,Male,Sharjah,IT,8500,No
+10,Maryam,31,Female,Abu Dhabi,Support,6200,Yes
+11,Ali,25,Male,Dubai,IT,5000,Yes
+12,Khalid,,Male,Dubai,IT,7500,Yes
+13,Noor,26,Female,,HR,5400,No
+14,Yasir,45,Male,Sharjah,Management,12000,Yes
+15,Sana,24,Female,Dubai,Sales,,No
+16,Bilal,36,Male,Ajman,Support,6800,
+17,Areeba,30,Female,Dubai,IT,7200,Yes
+18,Usman,33,Male,Abu Dhabi,Sales,7100,No
+19,Hina,29,Female,Sharjah,HR,6100,Yes
+20,Talha,40,Male,Dubai,Management,11000,Yes
